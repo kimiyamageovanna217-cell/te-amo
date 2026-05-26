@@ -1,0 +1,95 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+    text-align: center;
+    overflow-x: hidden;
+}
+
+/* tela inicial */
+.intro {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: white;
+}
+
+.intro button {
+    padding: 15px 25px;
+    border: none;
+    border-radius: 30px;
+    font-size: 18px;
+    cursor: pointer;
+}
+
+/* título principal */
+h1 {
+    color: white;
+}
+
+/* sub */
+.sub {
+    color: white;
+}
+
+/* 📌 TITULOS DOS CARDS (FONTE BONITA AQUI) */
+.card h2 {
+    font-family: "Georgia", serif;
+    font-size: 26px;
+    color: black;
+}
+
+/* cards */
+.card {
+    background: rgba(255,255,255,0.85);
+    max-width: 850px;
+    margin: 20px auto;
+    padding: 20px;
+    border-radius: 20px;
+    text-align: left;
+}
+
+/* fotos */
+.photos {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin: 20px 0;
+}
+
+.photos img {
+    width: 120px;
+    height: 120px;
+    object-fit: cover;
+    border-radius: 20px;
+    border: 3px solid white;
+}
+
+/* coração */
+.heart {
+    font-size: 60px;
+    animation: pulse 1s infinite;
+}
+
+@keyframes pulse {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.3); }
+    100% { transform: scale(1); }
+}
+
+/* corações caindo */
+.heart-fall {
+    position: fixed;
+    top: -10px;
+    animation: fall linear forwards;
+    pointer-events: none;
+}
+
+@keyframes fall {
+    to {
+        transform: translateY(100vh) rotate(360deg);
+        opacity: 0;
+    }
+}

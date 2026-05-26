@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<title>Nosso Amor ❤️</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- 🎁 TELA INICIAL -->
+<div id="intro" class="intro">
+    <h1>💖 Tenho um presente pra você...</h1>
+    <button onclick="abrirPresente()">Abrir meu presente 🎁</button>
+</div>
+
+<!-- SITE -->
+<div id="site" class="container" style="display:none;">
+
+    <div class="heart">❤️</div>
+
+    <h1>Nosso Amor</h1>
+
+    <p class="sub">
+        Uma história escrita pelo destino, vivida por dois corações que se encontraram no momento certo.
+    </p>
+
+    <!-- 📸 FOTOS -->
+    <div class="photos">
+        <img src="foto1.jpg">
+        <img src="foto2.jpg">
+        <img src="foto3.jpg">
+    </div>
+
+    <div class="card">
+        <h2>Como tudo começou</h2>
+        <p id="texto"></p>
+    </div>
+
+    <div class="card">
+        <h2>Nossos momentos</h2>
+        <p>
+            13/09/2025 – Nossa primeira vez na sorveteria<br>
+            27/09/2025 – Primeira vez no Xiru’s juntos<br>
+            23/11/2025 – Quando você me deu meu primeiro buquê<br>
+            01/12/2025 – Primeira foto juntos com música do Zézé<br>
+            25/12/2025 – Primeiro Natal juntos<br>
+            31/12/2025 – Virada do ano juntos<br>
+            14/02/2026 – Segundo buquê<br>
+            18/04/2026 – Nosso namoro oficial ❤️
+        </p>
+    </div>
+
+    <div class="card">
+        <h2>O que eu amo em você</h2>
+        <p>
+            Amo td em vc amorr, seus olhos seu sorriso, suas mãos, as veias que da pra ve no seu braço, o jeito que vc me trata, todo o amor, carinho e a preocupação que vc tem comigo obg por isso vidaaa, amo vc e td do jeito que vc é meu amor.
+        </p>
+    </div>
+
+    <div class="card">
+        <h2>Mensagem final</h2>
+        <p>
+            Eu te amo hoje, amanhã e sempre vou te amar morr, vc é tudo pra mim amorr n vivo mais sem vc meu amorrr ❤️ Obrigado por existir na minha vida amo mt vc meu amorrr ❤️❤️❤️
+        </p>
+    </div>
+
+    <button onclick="amor()">Clique aqui ❤️</button>
+
+</div>
+
+<script>
+function abrirPresente() {
+    document.getElementById("intro").style.display = "none";
+    document.getElementById("site").style.display = "block";
+    escrever();
+}
+
+/* ✍️ TEXTO COMPLETO (SEM CORTAR MAIS) */
+const texto = `Vi você pela primeira vez na escola em 2024. Você estava jogando vôlei e era sua vez de sacar a bola veio na minha direção dai joguei ele novamente para vc, vc me deu um sorrizinho, naquela hora meu coração acelerou minhas amigas começaram a falar que rolou um clima, mas naquele momento não aconteceu nada entre nós, te mandei até feliz aniversário naquele ano.
+
+No ano seguinte ainda via você sempre na escola falando com todo mundo menos comigo então meio que desisti, até que um dia na saída você chutou meu pé mas não falou nada, depois me mandou mensagem no insta pedindo desculpas e me chamando para dançar com você na festa junina da escola, mas não aceitei e tanto eu quanto você dançamos com outras pessoas.
+
+Na festa você sentou ao meu lado mas depois logo saiu, no outro dia você me mandou mensagem falando que eu estava muito bonita lá na festa e perguntando o que o menino tinha me mostrado no seu celular.
+
+Desde então começamos a conversar todos os dias pelo Instagram porque estávamos de férias da escola. Quando as férias acabaram você foi estudar à noite, não via você todos os dias mas nós ainda nos falávamos.
+
+Até que dia 13/09/2025 você me chamou para ir na sorveteria. Nós fomos, aquele dia foi bem estranho porque não sabíamos o que falar um para o outro pois ainda não nos conhecíamos direito.
+
+Duas semanas depois saímos de novo, ainda não sabíamos muito bem o que falar kkkkkk.
+
+Desde então você começou a frequentar minha casa, começamos a ficar e depois de um tempo começamos também a nos apresentar como namorados.
+
+Até que no dia 18/04/2026 você me pediu em namoro oficialmente com uma aliança solitária e um buquê de rosas vermelhas.
+
+Desde então percebi que amo muito você e que você é o amor da minha vida ❤️`;
+
+/* escrita */
+let i = 0;
+function escrever() {
+    if (i < texto.length) {
+        document.getElementById("texto").innerHTML += texto.charAt(i);
+        i++;
+        setTimeout(escrever, 25);
+    }
+}
+
+function amor() {
+    alert("Te amo muito meu amorr! ❤️");
+    coracoes();
+}
+
+/* mais corações */
+function coracoes() {
+    for (let i = 0; i < 150; i++) {
+        let heart = document.createElement("div");
+        heart.innerHTML = "❤️";
+        heart.classList.add("heart-fall");
+        document.body.appendChild(heart);
+
+        heart.style.left = Math.random() * 100 + "vw";
+        heart.style.fontSize = (Math.random() * 20 + 10) + "px";
+        heart.style.animationDuration = (Math.random() * 3 + 2) + "s";
+
+        setTimeout(() => {
+            heart.remove();
+        }, 6000);
+    }
+}
+</script>
+
+</body>
+</html>
